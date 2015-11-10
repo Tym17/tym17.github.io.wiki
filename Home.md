@@ -1,0 +1,9 @@
+# My pastebin
+http://www.webhostingsearch.com/articles/flat-file-cms.php
+https://anchorcms.com/
+http://picocms.org/
+http://philecms.com/
+http://sphido.org/
+http://www.razorcms.co.uk/
+http://flatpress.org/home/
+http://monstra.org/
