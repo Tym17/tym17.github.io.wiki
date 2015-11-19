@@ -12,3 +12,6 @@ http://monstra.org/
 
 
 http://thevectorlab.net/
+
+mutual php sdession
+http://stackoverflow.com/questions/18262878/how-to-prevent-php-sessions-being-shared-between-different-apache-vhosts
