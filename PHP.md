@@ -1,4 +1,3 @@
-# PHP
 ## Symfony
 * Create database
 `php bin/console doctrine:database:create`
