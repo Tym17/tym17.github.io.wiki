@@ -1,0 +1,1 @@
+https://addons.mozilla.org/en-US/firefox/addon/firefox-dev-blue-binary/
